@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký người dùng</title>
+    <link rel="stylesheet" href="css/baitap02.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-container">
+            <h1>Đăng ký tài khoản</h1>
+            
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="name">Họ và tên:</label>
+                    <input type="text" id="name" name="name" required>
+                    <span class="error" id="nameError"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="error" id="emailError"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Mật khẩu:</label>
+                    <input type="password" id="password" name="password" required>
+                    <span class="error" id="passwordError"></span>
+                </div>
+                
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="agree" name="agree" required>
+                    <label for="agree">Tôi đồng ý với các điều khoản dịch vụ</label>
+                    <span class="error" id="agreeError"></span>
+                </div>
+                
+                <button type="submit" class="submit-btn">Đăng ký</button>
+            </form>
+            
+            <div id="successMessage" class="success"></div>
+        </div>
+    </div>
+
+    <script src="js/baitap02.js"></script>
+</body>
+</html>

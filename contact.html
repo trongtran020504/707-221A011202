@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ - Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="avatar-container">
+                <img src="D:\707-221A011202\images\avt.jpg" alt="Avatar" class="avatar">
+            </div>
+            <h1 class="name">Trần Bình Trọng</h1>
+            <p class="title">Web Developer</p>
+        </header>
+
+        <nav class="breadcrumb">
+            <a href="index.html">Trang chủ</a> &gt; <span>Liên hệ</span>
+        </nav>
+
+        <main class="main-content">
+            <section class="contact-section">
+                <h2>Thông tin liên hệ</h2>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>trongtran020504@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div class="contact-details">
+                            <h3>Điện thoại</h3>
+                            <p>0359997184</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h3>Địa chỉ</h3>
+                            <p>TPHCM, Việt Nam</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">💼</div>
+                        <div class="contact-details">
+                            <h3>LinkedIn</h3>
+                            <p>linkedin.com/in/yourprofile</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3>Gửi tin nhắn cho tôi</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Tên của bạn" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Email của bạn" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" placeholder="Nội dung tin nhắn..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Gửi tin nhắn</button>
+                    </form>
+                </div>
+            </section>
+
+            <div class="navigation-links">
+                <a href="index.html" class="nav-btn">🏠 Trang chủ</a>
+                <a href="about.html" class="nav-btn">📖 Giới thiệu</a>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Cảm ơn bạn! Tin nhắn đã được gửi thành công.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

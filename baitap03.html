@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đồng hồ đếm ngược</title>
+    <link rel="stylesheet" href="css/baitap03.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Đồng hồ đếm ngược</h1>
+        
+        <div class="countdown-container">
+            <div id="countdown" class="countdown">10:00</div>
+            <div class="controls">
+                <button id="startBtn" onclick="startCountdown()">Bắt đầu</button>
+                <button id="pauseBtn" onclick="pauseCountdown()">Tạm dừng</button>
+                <button id="resetBtn" onclick="resetCountdown()">Reset</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div id="timeUpModal" class="modal">
+        <div class="modal-content">
+            <h2>Hết giờ!</h2>
+            <p>Thời gian đã kết thúc.</p>
+            <button onclick="closeModal()">Đóng</button>
+        </div>
+    </div>
+
+    <script src="js/baitap03.js"></script>
+</body>
+</html>
